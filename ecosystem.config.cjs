@@ -6,7 +6,7 @@ module.exports = {
     cwd: '/var/www/webkoth',
     env: {
       NODE_ENV: 'production',
-      PORT: 3000,
+      PORT: 3005,
       // Prefer IPv4 in DNS resolution — outgoing IPv6 to api.telegram.org
       // is blocked from RU hosting; default Happy Eyeballs sometimes picks
       // v6 first and ETIMEDOUT'es the Telegram lead-form delivery.
